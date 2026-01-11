@@ -1,4 +1,3 @@
-/* Mobile Menu */
 const toggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
@@ -6,13 +5,11 @@ toggle.addEventListener("click",()=>{
   navLinks.classList.toggle("active");
 });
 
-/* Navbar scroll */
 window.addEventListener("scroll",()=>{
   document.querySelector(".ai-navbar")
     .classList.toggle("scrolled",window.scrollY>50);
 });
 
-/* Carousel */
 const slides=document.querySelectorAll(".slide");
 let index=0;
 

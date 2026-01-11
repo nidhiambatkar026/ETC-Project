@@ -7,6 +7,7 @@
 
 body{
   background:#0f172a;
+  color:#fff;
 }
 
 /* ================= NAVBAR ================= */
@@ -32,31 +33,14 @@ body{
   display:flex;
   align-items:center;
   justify-content:space-between;
-  transition:0.4s ease;
 }
 
-.ai-navbar.scrolled .nav-inner{
-  padding:10px 30px;
-}
-
-/* LOGO */
 .brand img{
   height:48px;
-  transition:0.4s ease;
   cursor:pointer;
   filter:drop-shadow(0 0 10px rgba(56,189,248,0.7));
 }
 
-.brand:hover img{
-  transform:scale(1.1) rotate(-2deg);
-  filter:drop-shadow(0 0 20px rgba(34,197,94,1));
-}
-
-.ai-navbar.scrolled .brand img{
-  height:36px;
-}
-
-/* LINKS */
 .nav-links{
   list-style:none;
   display:flex;
@@ -67,25 +51,8 @@ body{
   color:#fff;
   text-decoration:none;
   font-size:15px;
-  position:relative;
 }
 
-.nav-links a::after{
-  content:"";
-  position:absolute;
-  left:0;
-  bottom:-5px;
-  width:0%;
-  height:2px;
-  background:linear-gradient(90deg,#38bdf8,#22c55e);
-  transition:0.4s ease;
-}
-
-.nav-links a:hover::after{
-  width:100%;
-}
-
-/* ACTIONS */
 .nav-actions{
   display:flex;
   align-items:center;
@@ -99,10 +66,6 @@ body{
   color:#000;
   font-weight:600;
   text-decoration:none;
-}
-
-.nav-btn:hover{
-  transform:translateY(-2px);
 }
 
 .menu-toggle{
@@ -153,8 +116,6 @@ body{
   left:50%;
   transform:translate(-50%,-50%);
   text-align:center;
-  color:#fff;
-  max-width:700px;
 }
 
 .slide-content h1{
@@ -176,13 +137,11 @@ body{
   text-decoration:none;
 }
 
-/* CONTROLS */
 .control{
   position:absolute;
   top:50%;
   transform:translateY(-50%);
   font-size:40px;
-  color:#fff;
   cursor:pointer;
   z-index:10;
 }
@@ -190,7 +149,57 @@ body{
 .prev{left:20px;}
 .next{right:20px;}
 
-/* RESPONSIVE */
+/* ================= CLIENTS SECTION ================= */
+.clients-section{
+  padding:80px 20px;
+  text-align:center;
+  background:#020617;
+}
+
+.clients-section h2{
+  font-size:36px;
+  margin-bottom:15px;
+  color:#38bdf8;
+}
+
+.clients-section p{
+  color:#cbd5f5;
+  margin-bottom:40px;
+}
+
+.clients-grid{
+  max-width:1100px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:30px;
+}
+
+.client-card{
+  background:#0f172a;
+  border-radius:16px;
+  padding:30px 20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.4);
+  transition:0.3s;
+}
+
+.client-card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 20px 40px rgba(56,189,248,0.3);
+}
+
+.client-card img{
+  max-width:140px;
+  margin-bottom:15px;
+  filter:brightness(0) invert(1);
+}
+
+.client-card h4{
+  font-size:18px;
+  color:#fff;
+}
+
+/* ================= RESPONSIVE ================= */
 @media(max-width:900px){
   .nav-links{
     position:absolute;
