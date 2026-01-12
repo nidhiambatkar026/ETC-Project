@@ -66,6 +66,7 @@ body{
   color:#000;
   font-weight:600;
   text-decoration:none;
+  cursor:pointer;
 }
 
 .menu-toggle{
@@ -149,7 +150,7 @@ body{
 .prev{left:20px;}
 .next{right:20px;}
 
-/* ================= CLIENTS SECTION ================= */
+/* ================= CLIENTS ================= */
 .clients-section{
   padding:80px 20px;
   text-align:center;
@@ -197,6 +198,55 @@ body{
 .client-card h4{
   font-size:18px;
   color:#fff;
+}
+
+/* ================= AUTH MODAL ================= */
+.auth-modal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.7);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  z-index:2000;
+}
+
+.auth-box{
+  background:#020617;
+  padding:30px;
+  border-radius:16px;
+  width:350px;
+  text-align:center;
+}
+
+.auth-box h2{
+  margin-bottom:20px;
+}
+
+.auth-box input{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:8px;
+  border:none;
+  outline:none;
+}
+
+.auth-box button{
+  width:100%;
+  padding:12px;
+  background:linear-gradient(135deg,#38bdf8,#22c55e);
+  border:none;
+  border-radius:30px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+.auth-box p{
+  margin-top:10px;
+  font-size:14px;
+  cursor:pointer;
+  color:#38bdf8;
 }
 
 /* ================= RESPONSIVE ================= */
